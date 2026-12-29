@@ -19,17 +19,18 @@ function Portfolio() {
 
   const chapters = [
     {
-      id: "uxui",
-      index: c.uxui.index,
-      title: c.uxui.title,
-      description: c.uxui.description,
-      variant: "ui" as const,
+      id: "saas",
+      index: c.saas.index,
+      title: c.saas.title,
+      description: c.saas.description,
+      variant: "saas" as const,
       items: [
         {
-          image: "/moyo.png",
-          link: "https://moyo-app.vercel.app/",
-          label: "Moyo",
-          role: r.moyo,
+          image: "/skriptaz.png",
+          link: "https://skriptaz.vercel.app/",
+          label: "Skriptaz",
+          role: r.skriptaz,
+          ...t.works.skriptazCase,
         },
       ],
     },
@@ -40,6 +41,12 @@ function Portfolio() {
       description: c.front.description,
       variant: "frontend" as const,
       items: [
+        {
+          image: "/sabelo.png",
+          link: "https://sabelo-zw.vercel.app/",
+          label: "Sabelo",
+          role: r.sabelo,
+        },
         {
           image: "/framerspring.png",
           link: "https://framerspring.vercel.app/",
@@ -63,6 +70,21 @@ function Portfolio() {
           link: "https://fozzo.netlify.app/",
           label: "Gutsy / Fozzo",
           role: r.gutsy,
+        },
+      ],
+    },
+    {
+      id: "uxui",
+      index: c.uxui.index,
+      title: c.uxui.title,
+      description: c.uxui.description,
+      variant: "ui" as const,
+      items: [
+        {
+          image: "/moyo.png",
+          link: "https://moyo-app.vercel.app/",
+          label: "Moyo",
+          role: r.moyo,
         },
       ],
     },

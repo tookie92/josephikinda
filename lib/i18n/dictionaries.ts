@@ -25,7 +25,13 @@ export type Dictionary = {
     visitSite: string;
     watchAnimation: string;
     seeMore: string;
+    openProduct: string;
+    skriptazCase: {
+      summary: string;
+      features: { title: string; body: string }[];
+    };
     chapters: {
+      saas: { index: string; title: string; description: string };
       uxui: { index: string; title: string; description: string };
       front: { index: string; title: string; description: string };
       lottie: { index: string; title: string; description: string };
@@ -33,6 +39,8 @@ export type Dictionary = {
     };
     roles: {
       moyo: string;
+      skriptaz: string;
+      sabelo: string;
       framerspring: string;
       velotrum: string;
       orjfall: string;
@@ -88,13 +96,29 @@ const en: Dictionary = {
   },
   works: {
     title: "Works",
-    subtitle: "Four chapters, four rhythms — UI, frontend, Lottie, 3D.",
+    subtitle: "Five chapters, five rhythms — SaaS, frontend, UI, Lottie, 3D.",
     visitSite: "Visit site",
     watchAnimation: "Watch animation",
     seeMore: "View",
+    openProduct: "Open the product",
+    skriptazCase: {
+      summary:
+        "A field kit for qualitative research that keeps a whole study in one place, from the first interview to the published findings.",
+      features: [
+        { title: "Record", body: "Capture each interview as it happens." },
+        { title: "Pin", body: "Mark key lines as a quote, a pain point, or a follow-up." },
+        { title: "Publish", body: "Group insights on a shared wall and publish the findings." },
+      ],
+    },
     chapters: {
+      saas: {
+        index: "01 — SaaS",
+        title: "SaaS Lab",
+        description:
+          "Complete software products, designed and built from the first idea to a live app.",
+      },
       uxui: {
-        index: "01 — UX / UI",
+        index: "03 — UX / UI",
         title: "UX/UI Studio",
         description:
           "Interfaces designed to be clear, memorable, and easy to use — from wireframe to final pixel.",
@@ -106,13 +130,13 @@ const en: Dictionary = {
           "Living Next.js sites: motion, performance, and interaction details that give products character.",
       },
       lottie: {
-        index: "03 — Motion",
+        index: "04 — Motion",
         title: "Lottie Craft",
         description:
           "Micro-animations and Lottie sequences that give interfaces breath — icons, logos, magical moments.",
       },
       wonders: {
-        index: "04 — 3D",
+        index: "05 — 3D",
         title: "3D WonderWorks",
         description:
           "Volume concepts and Blender animation — products, spaces, and immersive atmospheres.",
@@ -120,6 +144,8 @@ const en: Dictionary = {
     },
     roles: {
       moyo: "UX/UI — app product design",
+      skriptaz: "SaaS — interview research tool",
+      sabelo: "Frontend — slow fashion brand site",
       framerspring: "Frontend — motion landing",
       velotrum: "Frontend — brand site",
       orjfall: "Frontend — editorial build",
@@ -175,13 +201,29 @@ const de: Dictionary = {
   },
   works: {
     title: "Arbeiten",
-    subtitle: "Vier Kapitel, vier Rhythmen — UI, Frontend, Lottie, 3D.",
+    subtitle: "Fünf Kapitel, fünf Rhythmen — SaaS, Frontend, UI, Lottie, 3D.",
     visitSite: "Website öffnen",
     watchAnimation: "Animation ansehen",
     seeMore: "Ansehen",
+    openProduct: "Produkt öffnen",
+    skriptazCase: {
+      summary:
+        "Ein Werkzeugkasten für qualitative Forschung, der eine ganze Studie an einem Ort bündelt, vom ersten Interview bis zu den veröffentlichten Ergebnissen.",
+      features: [
+        { title: "Aufnehmen", body: "Jedes Interview direkt im Gespräch festhalten." },
+        { title: "Markieren", body: "Wichtige Stellen als Zitat, Problem oder Rückfrage kennzeichnen." },
+        { title: "Veröffentlichen", body: "Erkenntnisse auf einer gemeinsamen Wand bündeln und veröffentlichen." },
+      ],
+    },
     chapters: {
+      saas: {
+        index: "01 — SaaS",
+        title: "SaaS Lab",
+        description:
+          "Komplette Softwareprodukte, gestaltet und entwickelt von der ersten Idee bis zur Live-App.",
+      },
       uxui: {
-        index: "01 — UX / UI",
+        index: "03 — UX / UI",
         title: "UX/UI Studio",
         description:
           "Interfaces, die klar, einprägsam und einfach zu bedienen sind — vom Wireframe bis zum finalen Pixel.",
@@ -193,13 +235,13 @@ const de: Dictionary = {
           "Lebendige Next.js-Sites: Motion, Performance und Interaktionsdetails mit Charakter.",
       },
       lottie: {
-        index: "03 — Motion",
+        index: "04 — Motion",
         title: "Lottie Craft",
         description:
           "Mikroanimationen und Lottie-Sequenzen, die Interfaces atmen lassen — Icons, Logos, magische Momente.",
       },
       wonders: {
-        index: "04 — 3D",
+        index: "05 — 3D",
         title: "3D WonderWorks",
         description:
           "Volumenkonzepte und Blender-Animation — Produkte, Räume und immersive Atmosphären.",
@@ -207,6 +249,8 @@ const de: Dictionary = {
     },
     roles: {
       moyo: "UX/UI — App Product Design",
+      skriptaz: "SaaS — Tool für Interviewforschung",
+      sabelo: "Frontend — Slow-Fashion-Markenseite",
       framerspring: "Frontend — Motion Landing",
       velotrum: "Frontend — Brand Site",
       orjfall: "Frontend — Editorial Build",
@@ -262,13 +306,29 @@ const fr: Dictionary = {
   },
   works: {
     title: "Works",
-    subtitle: "Quatre chapitres, quatre rythmes — UI, frontend, Lottie, 3D.",
+    subtitle: "Cinq chapitres, cinq rythmes — SaaS, frontend, UI, Lottie, 3D.",
     visitSite: "Visiter le site",
     watchAnimation: "Voir l'animation",
     seeMore: "Voir",
+    openProduct: "Ouvrir le produit",
+    skriptazCase: {
+      summary:
+        "Un kit de terrain pour la recherche qualitative, qui réunit toute une étude au même endroit, du premier entretien à la synthèse publiée.",
+      features: [
+        { title: "Enregistrer", body: "Capturer chaque entretien pendant l'échange." },
+        { title: "Marquer", body: "Épingler les passages clés : citation, problème ou suivi." },
+        { title: "Publier", body: "Regrouper les enseignements sur un mur partagé et publier la synthèse." },
+      ],
+    },
     chapters: {
+      saas: {
+        index: "01 — SaaS",
+        title: "SaaS Lab",
+        description:
+          "Des produits logiciels complets, conçus et développés de la première idée à l'application en ligne.",
+      },
       uxui: {
-        index: "01 — UX / UI",
+        index: "03 — UX / UI",
         title: "UX/UI Studio",
         description:
           "Interfaces pensées pour être claires, mémorables et faciles à utiliser — du wireframe au pixel final.",
@@ -280,13 +340,13 @@ const fr: Dictionary = {
           "Sites Next.js vivants : motion, performance et détails d'interaction qui donnent du caractère au produit.",
       },
       lottie: {
-        index: "03 — Motion",
+        index: "04 — Motion",
         title: "Lottie Craft",
         description:
           "Micro-animations et séquences Lottie qui donnent du souffle aux interfaces — icônes, logos, moments magiques.",
       },
       wonders: {
-        index: "04 — 3D",
+        index: "05 — 3D",
         title: "3D WonderWorks",
         description:
           "Concepts en volumes et animations Blender — produits, espaces et atmosphères immersives.",
@@ -294,6 +354,8 @@ const fr: Dictionary = {
     },
     roles: {
       moyo: "UX/UI — app product design",
+      skriptaz: "SaaS — outil de recherche par entretiens",
+      sabelo: "Frontend — site de marque slow fashion",
       framerspring: "Frontend — motion landing",
       velotrum: "Frontend — brand site",
       orjfall: "Frontend — editorial build",
